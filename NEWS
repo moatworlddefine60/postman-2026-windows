@@ -1,5 +1,5 @@
-Changes in this build
+== 12.42.3 (2026-12-19) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- reduced startup time
+- updated translations
+- smoothed seeking on network streams
