@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_postman-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Postman 2026 is the current Windows desktop build of Postman's API platform. Version 12.42.3 is the latest release carried in the winget package manifest for this date. The installed app is a full API client: you build a request in a tab, pick GET, POST, PUT or DELETE, set headers and a body, and see the response status, headers and payload next to it. Requests are saved into collections, paired with environments that hold base URLs and tokens, and shared through workspaces with other people on the team.
@@ -25,7 +25,7 @@ Around the request builder sit the tools that make collections reusable. The Col
 ![Postman 2026 save request dialog with the collection and environment pickers](screenshots/postman-2026-1.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_postman-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -131,7 +131,7 @@ Use the download button on this page — it opens the Postman 2026 12.42.3 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_postman-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
