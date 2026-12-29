@@ -30,7 +30,6 @@ Around the request builder sit the tools that make collections reusable. The Col
 
 ## Features
 
-
 - **Request builder for any protocol:** REST, GraphQL, gRPC, WebSocket, SOAP, GraphQL subscriptions and raw HTTP requests open in the same tabbed interface, with saved request history and multi-tab comparison.
 - **Collections and workspaces:** Requests are grouped into collections that can be nested in folders, documented, forked and shared through workspaces, with search across every saved request in the workspace.
 - **Environments and variables:** Global, collection and environment variables store base URLs, keys and tokens, with dynamic variables and a secret value type that stays out of exports and logs.
@@ -125,7 +124,6 @@ Use the download button on this page — it opens the Postman 2026 12.42.3 offli
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -133,9 +131,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_postman-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: postman 2026 · postman 2026 free download · postman 2026 full version · postman 2026 offline installer · postman 2026 windows 11 · postman 2026 windows 10 · postman 2026 setup · postman 2026 x64*
 
 ## Credits
 
